@@ -2702,7 +2702,106 @@
    "vestuario": "chaleco-punto",
    "sitio": "madrid-rio",
    "creada": "2026-11-27T13:45:14.132527+00:00"
+  },
+  {
+   "archivo": "20261129-131326-1.jpg",
+   "tanda": "20261129-131326",
+   "etiqueta": "viaje",
+   "tema": "escapada de fin de semana",
+   "escena": "The same woman, medium shot on Cava Baja in La Latina during a crisp autumn late afternoon with golden light casting long shadows, wearing a heather-grey hoodie with the sleeves pushed up, leaning casually against a classic tiled bar front with mosaic details, gentle closed-mouth smile, hands out of frame, nothing held in her hands, arms relaxed, framed from the chest up",
+   "usada": null,
+   "vestuario": "gris-sudadera",
+   "sitio": "cava-baja",
+   "creada": "2026-11-29T13:13:55.736664+00:00"
+  },
+  {
+   "archivo": "20261129-131326-2.jpg",
+   "tanda": "20261129-131326",
+   "etiqueta": "viaje",
+   "tema": "escapada de fin de semana",
+   "escena": "The same woman, close-up on Cava Baja in La Latina during a crisp autumn late afternoon with warm golden sunlight filtering down the historic street, wearing a heather-grey hoodie with the sleeves pushed up, turned slightly sideways with a soft expression and lips closed, traditional colorful tiled bar fronts softly blurred in the background.",
+   "usada": null,
+   "vestuario": "gris-sudadera",
+   "sitio": "cava-baja",
+   "creada": "2026-11-29T13:14:05.517247+00:00"
+  },
+  {
+   "archivo": "20261129-131326-3.jpg",
+   "tanda": "20261129-131326",
+   "etiqueta": "viaje",
+   "tema": "escapada de fin de semana",
+   "escena": "The same woman, medium shot on Cava Baja in La Latina during a crisp autumn late afternoon with rich golden hour illumination, wearing a heather-grey hoodie with the sleeves pushed up, facing forward with a subtle half-smile and lips together, framed against vibrant vintage tiled bar fronts.",
+   "usada": null,
+   "vestuario": "gris-sudadera",
+   "sitio": "cava-baja",
+   "creada": "2026-11-29T13:14:13.137522+00:00"
+  },
+  {
+   "archivo": "20261129-131413-1.jpg",
+   "tanda": "20261129-131413",
+   "etiqueta": "varios",
+   "tema": "el look del día",
+   "escena": "The same woman, medium shot, sitting at home on a linen sofa with a wool throw, wearing a forest-green ribbed turtleneck jumper, leaning back against the cushions with a relaxed posture, hands resting softly in her lap, gentle closed-mouth smile, warm autumn golden hour sunlight streaming through the window creating long shadows and highlighting the texture of the knit fabric.",
+   "usada": null,
+   "vestuario": "verde-cuello",
+   "sitio": "casa-sofa",
+   "creada": "2026-11-29T13:14:27.897169+00:00"
+  },
+  {
+   "archivo": "20261129-131413-2.jpg",
+   "tanda": "20261129-131413",
+   "etiqueta": "varios",
+   "tema": "el look del día",
+   "escena": "The same woman, close-up shot, sitting at home on a linen sofa with a wool throw, wearing a forest-green ribbed turtleneck jumper, turned slightly to the side looking softly towards the light, hands relaxed out of frame, subtle soft smile, warm autumn afternoon light casting a golden glow on her skin and the surrounding cozy interior.",
+   "usada": null,
+   "vestuario": "verde-cuello",
+   "sitio": "casa-sofa",
+   "creada": "2026-11-29T13:14:34.978108+00:00"
+  },
+  {
+   "archivo": "20261129-131413-3.jpg",
+   "tanda": "20261129-131413",
+   "etiqueta": "varios",
+   "tema": "el look del día",
+   "escena": "The same woman, medium close-up shot, sitting at home on a linen sofa with a wool throw, wearing a forest-green ribbed turtleneck jumper, facing forward with a playful yet elegant expression, hands resting naturally, soft lips closed, warm autumn light filtering in from the side accentuating the rich forest-green color of the jumper.",
+   "usada": null,
+   "vestuario": "verde-cuello",
+   "sitio": "casa-sofa",
+   "creada": "2026-11-29T13:14:52.344577+00:00"
+  },
+  {
+   "archivo": "20261129-131452-1.jpg",
+   "tanda": "20261129-131452",
+   "etiqueta": "casa",
+   "tema": "tarde de pintar en casa",
+   "escena": "The same woman, medium shot in the brick courtyards of Matadero, wearing a fitted black fine-knit jumper with a gold chain necklace, leaning slightly against a weathered red brick wall during a golden autumn afternoon, soft warm sunlight filtering through bare trees, surrounded by fallen golden leaves, looking playfully at the camera with a soft closed-mouth smile, hands resting gently out of sight.",
+   "usada": null,
+   "vestuario": "negro-punto",
+   "sitio": "matadero",
+   "creada": "2026-11-29T13:15:02.898271+00:00"
+  },
+  {
+   "archivo": "20261129-131452-2.jpg",
+   "tanda": "20261129-131452",
+   "etiqueta": "casa",
+   "tema": "tarde de pintar en casa",
+   "escena": "The same woman, close-up shot in the brick courtyards of Matadero, wearing a fitted black fine-knit jumper with a gold chain necklace, standing outdoors as the late autumn sun creates a warm golden rim light, crisp evening air, turning her head slightly with a subtle knowing smile, closed lips, hands not visible.",
+   "usada": null,
+   "vestuario": "negro-punto",
+   "sitio": "matadero",
+   "creada": "2026-11-29T13:15:08.631209+00:00"
+  },
+  {
+   "archivo": "20261129-131452-3.jpg",
+   "tanda": "20261129-131452",
+   "etiqueta": "casa",
+   "tema": "tarde de pintar en casa",
+   "escena": "The same woman, medium close-up shot in the brick courtyards of Matadero, wearing a fitted black fine-knit jumper with a gold chain necklace, framed against historic industrial brick architecture during the golden hour of a late November afternoon, soft diffused autumn light, gentle and charming expression with lips softly closed, hands resting out of frame.",
+   "usada": null,
+   "vestuario": "negro-punto",
+   "sitio": "matadero",
+   "creada": "2026-11-29T13:15:17.643432+00:00"
   }
  ],
- "actualizado": "2026-11-29T10:56:39.519479+00:00"
+ "actualizado": "2026-11-29T13:15:17.643487+00:00"
 }
