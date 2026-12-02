@@ -2801,7 +2801,106 @@
    "vestuario": "negro-punto",
    "sitio": "matadero",
    "creada": "2026-11-29T13:15:17.643432+00:00"
+  },
+  {
+   "archivo": "20261202-085317-1.jpg",
+   "tanda": "20261202-085317",
+   "etiqueta": "calle",
+   "tema": "paseo con Booby por el parque",
+   "escena": "The same woman, half-body shot inside a small bookshop with full shelves behind, wearing a black quilted puffer jacket with a grey beanie, gentle closed-mouth smile, soft winter low sun filtering through the shop window casting a warm glow, cinematic lighting.",
+   "usada": null,
+   "vestuario": "plumifero",
+   "sitio": "libreria",
+   "creada": "2026-12-02T08:53:28.854347+00:00"
+  },
+  {
+   "archivo": "20261202-085317-2.jpg",
+   "tanda": "20261202-085317",
+   "etiqueta": "calle",
+   "tema": "paseo con Booby por el parque",
+   "escena": "The same woman, wearing a black quilted puffer jacket with a grey beanie, looking slightly to the side with lips together, crisp winter daylight illuminating her face softly, photorealistic, hands out of frame, nothing held in her hands, arms relaxed, framed from the chest up",
+   "usada": null,
+   "vestuario": "plumifero",
+   "sitio": "libreria",
+   "creada": "2026-12-02T08:53:49.565417+00:00"
+  },
+  {
+   "archivo": "20261202-085317-3.jpg",
+   "tanda": "20261202-085317",
+   "etiqueta": "calle",
+   "tema": "paseo con Booby por el parque",
+   "escena": "The same woman, medium close-up shot inside a small bookshop with full shelves behind, wearing a black quilted puffer jacket with a grey beanie, soft smile with lips together, looking directly at the camera, warm golden hour winter sunbeams from outside, high detail.",
+   "usada": null,
+   "vestuario": "plumifero",
+   "sitio": "libreria",
+   "creada": "2026-12-02T08:54:03.861985+00:00"
+  },
+  {
+   "archivo": "20261202-085403-1.jpg",
+   "tanda": "20261202-085403",
+   "etiqueta": "varios",
+   "tema": "el look del día",
+   "escena": "The same woman, medium shot at home by a tall window with linen curtains, wearing a bright red crew-neck jumper, standing sideways and looking over the shoulder with a soft closed-mouth smile, crisp winter sunlight from Madrid illuminating the scene, clear blue winter sky visible outside",
+   "usada": null,
+   "vestuario": "rojo-jersey",
+   "sitio": "casa-ventana",
+   "creada": "2026-12-02T08:54:14.997902+00:00"
+  },
+  {
+   "archivo": "20261202-085403-2.jpg",
+   "tanda": "20261202-085403",
+   "etiqueta": "varios",
+   "tema": "el look del día",
+   "escena": "The same woman, close-up at home by a tall window with linen curtains, wearing a bright red crew-neck jumper, facing the camera directly with a subtle smile, hands resting naturally out of frame, low winter sun casting warm golden highlights",
+   "usada": null,
+   "vestuario": "rojo-jersey",
+   "sitio": "casa-ventana",
+   "creada": "2026-12-02T08:54:23.644888+00:00"
+  },
+  {
+   "archivo": "20261202-085403-3.jpg",
+   "tanda": "20261202-085403",
+   "etiqueta": "varios",
+   "tema": "el look del día",
+   "escena": "The same woman, medium shot at home by a tall window with linen curtains, wearing a bright red crew-neck jumper, leaning slightly against the window frame with eyes sparkling and a playful gentle smile, bright dry Madrid winter daylight",
+   "usada": null,
+   "vestuario": "rojo-jersey",
+   "sitio": "casa-ventana",
+   "creada": "2026-12-02T08:54:32.724422+00:00"
+  },
+  {
+   "archivo": "20261202-085432-1.jpg",
+   "tanda": "20261202-085432",
+   "etiqueta": "varios",
+   "tema": "probando sitios nuevos para desayunar",
+   "escena": "The same woman, medium shot, wearing a camel wool coat over a charcoal polo neck, standing on a narrow street in Malasaña with old balconies behind her, crisp dry Madrid winter air, low bright winter sun casting sharp shadows, soft closed-lip smile, looking slightly off-camera.",
+   "usada": null,
+   "vestuario": "camel-abrigo",
+   "sitio": "malasana",
+   "creada": "2026-12-02T08:54:43.500524+00:00"
+  },
+  {
+   "archivo": "20261202-085432-2.jpg",
+   "tanda": "20261202-085432",
+   "etiqueta": "varios",
+   "tema": "probando sitios nuevos para desayunar",
+   "escena": "The same woman, close-up shot, wearing a camel wool coat over a charcoal polo neck, positioned on a narrow street in Malasaña with old balconies behind her, clear blue winter sky, warm low sun hitting her face, gentle smile, looking directly at the camera with a playful glance.",
+   "usada": null,
+   "vestuario": "camel-abrigo",
+   "sitio": "malasana",
+   "creada": "2026-12-02T08:54:51.374132+00:00"
+  },
+  {
+   "archivo": "20261202-085432-3.jpg",
+   "tanda": "20261202-085432",
+   "etiqueta": "varios",
+   "tema": "probando sitios nuevos para desayunar",
+   "escena": "The same woman, medium shot, wearing a camel wool coat over a charcoal polo neck, leaning slightly against a weathered wall on a narrow street in Malasaña with old balconies behind her, bright winter daylight, serene expression with lips together, candid sideways look.",
+   "usada": null,
+   "vestuario": "camel-abrigo",
+   "sitio": "malasana",
+   "creada": "2026-12-02T08:54:58.469918+00:00"
   }
  ],
- "actualizado": "2026-12-02T00:16:15.130854+00:00"
+ "actualizado": "2026-12-02T08:54:58.469967+00:00"
 }
