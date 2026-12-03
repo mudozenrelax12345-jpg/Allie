@@ -1,4 +1,4 @@
-Comprobaciones · 2026-12-03 05:31 UTC
+Comprobaciones · 2026-12-03 11:00 UTC
 falta el reel de hoy: si
 
 ━━━━ prueba_texto_mira
@@ -8,7 +8,7 @@ ok   el encargo prohíbe inventar lo que no se ve
 ok   devuelve el texto nuevo
 · No pude escribir el texto mirando las fotos: Gemini caído
 ok   si el revisor de texto falla, no inventa nada
-· No pude leer /tmp/reel-texto-xyspwh3t/no-existe.jpg para escribir el texto: [Errno 2] No such file or directory: '/tmp/reel-texto-xyspwh3t/no-existe.jpg'
+· No pude leer /tmp/reel-texto-fvz2pviq/no-existe.jpg para escribir el texto: [Errno 2] No such file or directory: '/tmp/reel-texto-fvz2pviq/no-existe.jpg'
 ok   sin fotos que mirar, no escribe
 ok   un texto en blanco no cuenta como texto
 ok   guion_del_banco encuentra las fotos del apunte real
@@ -116,7 +116,7 @@ todo arranca con los inputs vacíos
    OK prueba_vacias
 ━━━━ prueba_identidad
 ok   20261009-1439-1.jpg (rubia de ojos verdes, es ella) → es ella · es ella (ojos verdes → verdes, pelo rubio con mechas claras → rubio con mechas claras)
-ok   20261009-1439-2.jpg (castaña de ojos oscuros, no es ella) → no es ella · no es ella: Los ojos de la nueva foto son marrones en lugar de verdes y el tono del pelo es más oscuro. (ojos verdes → marrones, pelo rubio claro → castaño claro)
+ok   20261009-1439-2.jpg (castaña de ojos oscuros, no es ella) → no es ella · no es ella: Los ojos son marrones en la nueva foto en lugar de verdes. (ojos verdes → marrones, pelo rubio claro → castaño claro)
 ok   sana-con-foto-de-referencia.jpg (otra mujer, pero la foto está bien hecha) → no es ella · no es ella: El color de los ojos y el tono del pelo son completamente diferentes. (ojos verdes → marrones, pelo rubio → castaño oscuro / negro)
 
 el revisor distingue a Allie
@@ -132,12 +132,12 @@ ok   un fichero que falta no revienta nada
 el vídeo sale marcado y entero
    OK prueba_marca
 ━━━━ prueba_pisadas
-· Tanda 20261203-053204 · un café por la mañana · etiqueta «cafe»
-· Foto 1 al banco (20261203-053204-1.jpg)
-· Foto 2 al banco (20261203-053204-2.jpg)
-· Tanda 20261203-053204b · un paseo por el barrio · etiqueta «calle»
-· Foto 1 al banco (20261203-053204b-1.jpg)
-· Foto 2 al banco (20261203-053204b-2.jpg)
+· Tanda 20261203-110047 · un café por la mañana · etiqueta «cafe»
+· Foto 1 al banco (20261203-110047-1.jpg)
+· Foto 2 al banco (20261203-110047-2.jpg)
+· Tanda 20261203-110047b · un paseo por el barrio · etiqueta «calle»
+· Foto 1 al banco (20261203-110047b-1.jpg)
+· Foto 2 al banco (20261203-110047b-2.jpg)
 ok   dice haber metido 4
 ok   y hay 4 ficheros de verdad en el banco
 ok   ninguna ficha del índice repite archivo
