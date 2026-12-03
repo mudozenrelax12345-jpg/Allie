@@ -947,7 +947,22 @@ def main():
         log(f"Marca de IA en el fichero: {detalle}")
     except Exception as e:  # noqa: BLE001
         log(f"No se pudo marcar el vídeo como generado con IA: {e}")
-    url = subir(video)
+    # EL ALOJAMIENTO DE PASO YA NO HACE FALTA, Y NO PUEDE COSTAR UN REEL.
+    # Esto venía del camino viejo por Metricool, que necesitaba una dirección
+    # pública del vídeo. Desde el 17 de octubre publica app/publicar.py, que
+    # sirve el fichero desde ESTE repositorio (raw.githubusercontent.com) y no
+    # mira este campo para nada. El 3 de diciembre fallaron los cinco sitios a
+    # la vez -litterbox 412, catbox «Invalid uploader», tmpfiles 0 bytes, uguu
+    # sin DNS y 0x0 con las subidas cerradas- y se llevaron por delante un reel
+    # ya montado y marcado: subir() revienta ANTES de escribir ultimo.json, así
+    # que el vídeo quedó en el repositorio sin que nadie supiera que existía.
+    # Que no haya dónde dejar una copia de paso no es motivo para perder el día.
+    try:
+        url = subir(video)
+    except Exception as e:  # noqa: BLE001
+        log(f"Ningún alojamiento de paso aceptó el vídeo ({e}). Sigo: "
+            f"publicar.py lo sirve desde el repositorio.")
+        url = ""
 
     # Un reel sin texto es peor que un reel que falla: sale publicable y
     # mudo, y nadie se entera hasta que está en Instagram. Pasó hoy.
@@ -963,7 +978,7 @@ def main():
              "creado": datetime.now(timezone.utc).isoformat(), "programado": False}
     (VIDEOS / "ultimo.json").write_text(json.dumps(datos, ensure_ascii=False, indent=1), encoding="utf-8")
     issue(f"🎬 Reel listo · {g.get('idea', '')[:60]}",
-          f"**Idea:** {g.get('idea', '')}\n\n**Vídeo:** {url}\n\n**Texto propuesto:**\n\n{g.get('texto', '')}\n\n"
+          f"**Idea:** {g.get('idea', '')}\n\n**Vídeo:** {url or ('videos/' + video.name)}\n\n**Texto propuesto:**\n\n{g.get('texto', '')}\n\n"
           f"{hashtags}\n\n_Claude lo programará en Metricool como Trial Reel._")
     log("Listo.")
 
