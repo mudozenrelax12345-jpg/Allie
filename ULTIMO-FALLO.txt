@@ -1,19 +1,16 @@
-2026-11-25 20:30 UTC · banco
+2026-12-03 05:32 UTC
 
 Traceback (most recent call last):
-  File "/home/runner/work/Allie/Allie/app/banco.py", line 395, in <module>
+  File "/home/runner/work/Allie/Allie/app/reel.py", line 973, in <module>
     main()
-  File "/home/runner/work/Allie/Allie/app/banco.py", line 367, in main
-    n, m = llenar(por_tema, tema, vestuario, sitio)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/Allie/Allie/app/banco.py", line 278, in llenar
-    fila = escenas(p, cuantas, tema, vestuario, sitio)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/Allie/Allie/app/banco.py", line 217, in escenas
-    g = gemini.json_(prompt)
-        ^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/Allie/Allie/app/gemini.py", line 200, in json_
-    raise GeminiError(f"JSON inválido de Gemini: {fallo}. Decía:\n{bruto[:500]}")
-gemini.GeminiError: JSON inválido de Gemini: Expecting property name enclosed in double quotes: line 1 column 2 (char 1). Decía:
-{'escenas': ['The same woman, walking along Madrid Río with the bridges behind, wearing a lilac mohair jumper, in a medium shot with a soft smile, as the warm light of the afternoon sun casts a glow on her face', 'The same woman, with a lilac mohair jumper, in a close-up shot, looking straight ahead with a subtle smile, the bridges of Madrid Río blurred in the background', 'The same woman, wearing a lilac mohair jumper, in a medium shot, slightly turning her head to the side, with a gentle smile
+  File "/home/runner/work/Allie/Allie/app/reel.py", line 950, in main
+    url = subir(video)
+          ^^^^^^^^^^^^
+  File "/home/runner/work/Allie/Allie/app/reel.py", line 757, in subir
+    raise RuntimeError("Ningún alojamiento aceptó el archivo · " + " | ".join(dichos))
+RuntimeError: Ningún alojamiento aceptó el archivo · litterbox: respondió «<html>
+<head><title>412 Precondition Failed</title></head>
+<body>
+<center><h1>412 Precondition Failed</h1></center>
+» | catbox: respondió «Invalid uploader» | tmpfiles: https://tmpfiles.org/dl/wcAAuo8tBdDR/reel_20261203_0532.mp4 devuelve HTTP 200, text/html; charset=utf-8, 0 bytes — no es imagen ni vídeo | uguu: ConnectionError HTTPSConnectionPool(host='uguu.se', port=443): Max retries exceeded with url: /upload (Caused by NameResolutionError("HT | 0x0: respondió «uploads disabled because it’s been almost nothing but AI botnet spam for the past few months. will be back with a few ch»
 
