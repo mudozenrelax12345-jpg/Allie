@@ -1,4 +1,4 @@
-Comprobaciones del banco · 2026-12-02 14:08 UTC
+Comprobaciones del banco · 2026-12-03 03:41 UTC
 ━━━━ prueba_vacias
 ok   ajustes arranca con los inputs vacíos
 ok   cloudflare arranca con los inputs vacíos
@@ -51,7 +51,7 @@ todo arranca con los inputs vacíos
    OK prueba_vacias
 ━━━━ prueba_identidad
 ok   20261009-1439-1.jpg (rubia de ojos verdes, es ella) → es ella · es ella (ojos verdes → verdes, pelo rubio con mechas claras → rubio con mechas claras)
-ok   20261009-1439-2.jpg (castaña de ojos oscuros, no es ella) → no es ella · no es ella: Los ojos son marrones en lugar de verdes y el tono base del pelo es más oscuro. (ojos verdes → marrones, pelo rubio claro → castaño claro)
+ok   20261009-1439-2.jpg (castaña de ojos oscuros, no es ella) → no es ella · no es ella: Los ojos en la foto nueva son marrones en lugar de verdes. (ojos verdes → marrones, pelo rubio claro → castaño claro)
 ok   sana-con-foto-de-referencia.jpg (otra mujer, pero la foto está bien hecha) → no es ella · no es ella: El color de los ojos y el tono del pelo son completamente diferentes. (ojos verdes → marrones, pelo rubio claro → castaño oscuro / moreno)
 
 el revisor distingue a Allie
@@ -67,12 +67,12 @@ ok   The same woman, walking down a street in autumn, smiling a
 ninguna escena pide manos después de quitárselas
    OK prueba_manos
 ━━━━ prueba_pisadas
-· Tanda 20261202-140852 · un café por la mañana · etiqueta «cafe»
-· Foto 1 al banco (20261202-140852-1.jpg)
-· Foto 2 al banco (20261202-140852-2.jpg)
-· Tanda 20261202-140852b · un paseo por el barrio · etiqueta «calle»
-· Foto 1 al banco (20261202-140852b-1.jpg)
-· Foto 2 al banco (20261202-140852b-2.jpg)
+· Tanda 20261203-034115 · un café por la mañana · etiqueta «cafe»
+· Foto 1 al banco (20261203-034115-1.jpg)
+· Foto 2 al banco (20261203-034115-2.jpg)
+· Tanda 20261203-034115b · un paseo por el barrio · etiqueta «calle»
+· Foto 1 al banco (20261203-034115b-1.jpg)
+· Foto 2 al banco (20261203-034115b-2.jpg)
 ok   dice haber metido 4
 ok   y hay 4 ficheros de verdad en el banco
 ok   ninguna ficha del índice repite archivo
