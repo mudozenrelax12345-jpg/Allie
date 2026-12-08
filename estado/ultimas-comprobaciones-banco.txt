@@ -1,4 +1,4 @@
-Comprobaciones del banco · 2026-12-08 05:26 UTC
+Comprobaciones del banco · 2026-12-08 15:24 UTC
 ━━━━ prueba_vacias
 ok   ajustes arranca con los inputs vacíos
 ok   cloudflare arranca con los inputs vacíos
@@ -50,8 +50,8 @@ ok   lista vacía es lista vacía
 todo arranca con los inputs vacíos
    OK prueba_vacias
 ━━━━ prueba_identidad
-ok   20261009-1439-1.jpg (rubia de ojos verdes, es ella) → es ella · es ella (ojos verdes → verdes, pelo rubio con mechas más claras → rubio con mechas más claras)
-ok   20261009-1439-2.jpg (castaña de ojos oscuros, no es ella) → no es ella · no es ella: El color de los ojos ha cambiado de verdes a marrones. (ojos verdes → marrones, pelo rubio claro con mechas → castaño claro con mechas)
+ok   20261009-1439-1.jpg (rubia de ojos verdes, es ella) → es ella · es ella (ojos verdes → verdes, pelo rubio con mechas claras → rubio con mechas claras)
+ok   20261009-1439-2.jpg (castaña de ojos oscuros, no es ella) → no es ella · no es ella: Los ojos son marrones en lugar de verdes y el tono base del pelo es más oscuro. (ojos verdes → marrones, pelo rubio claro → castaño claro)
 ok   sana-con-foto-de-referencia.jpg (otra mujer, pero la foto está bien hecha) → no es ella · no es ella: El color de los ojos y el tono del pelo son completamente diferentes. (ojos verdes → marrones, pelo rubio → castaño oscuro / negro)
 
 el revisor distingue a Allie
@@ -67,12 +67,12 @@ ok   The same woman, walking down a street in autumn, smiling a
 ninguna escena pide manos después de quitárselas
    OK prueba_manos
 ━━━━ prueba_pisadas
-· Tanda 20261208-052638 · un café por la mañana · etiqueta «cafe»
-· Foto 1 al banco (20261208-052638-1.jpg)
-· Foto 2 al banco (20261208-052638-2.jpg)
-· Tanda 20261208-052638b · un paseo por el barrio · etiqueta «calle»
-· Foto 1 al banco (20261208-052638b-1.jpg)
-· Foto 2 al banco (20261208-052638b-2.jpg)
+· Tanda 20261208-152421 · un café por la mañana · etiqueta «cafe»
+· Foto 1 al banco (20261208-152421-1.jpg)
+· Foto 2 al banco (20261208-152421-2.jpg)
+· Tanda 20261208-152421b · un paseo por el barrio · etiqueta «calle»
+· Foto 1 al banco (20261208-152421b-1.jpg)
+· Foto 2 al banco (20261208-152421b-2.jpg)
 ok   dice haber metido 4
 ok   y hay 4 ficheros de verdad en el banco
 ok   ninguna ficha del índice repite archivo
