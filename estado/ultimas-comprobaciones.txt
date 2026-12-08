@@ -1,4 +1,4 @@
-Comprobaciones · 2026-12-07 17:29 UTC
+Comprobaciones · 2026-12-08 00:47 UTC
 falta el reel de hoy: si
 
 ━━━━ prueba_texto_mira
@@ -8,7 +8,7 @@ ok   el encargo prohíbe inventar lo que no se ve
 ok   devuelve el texto nuevo
 · No pude escribir el texto mirando las fotos: Gemini caído
 ok   si el revisor de texto falla, no inventa nada
-· No pude leer /tmp/reel-texto-y6ov4d4d/no-existe.jpg para escribir el texto: [Errno 2] No such file or directory: '/tmp/reel-texto-y6ov4d4d/no-existe.jpg'
+· No pude leer /tmp/reel-texto-e6oxpxce/no-existe.jpg para escribir el texto: [Errno 2] No such file or directory: '/tmp/reel-texto-e6oxpxce/no-existe.jpg'
 ok   sin fotos que mirar, no escribe
 ok   un texto en blanco no cuenta como texto
 ok   guion_del_banco encuentra las fotos del apunte real
@@ -116,8 +116,8 @@ todo arranca con los inputs vacíos
    OK prueba_vacias
 ━━━━ prueba_identidad
 ok   20261009-1439-1.jpg (rubia de ojos verdes, es ella) → es ella · es ella (ojos verdes → verdes, pelo rubio con mechas → rubio con mechas)
-ok   20261009-1439-2.jpg (castaña de ojos oscuros, no es ella) → no es ella · no es ella: Los ojos de la referencia son claramente verdes y los de la nueva foto son marrones, además de cambiar el tono del pelo a un castaño más oscuro. (ojos verdes → marrones, pelo rubio claro → castaño claro)
-ok   sana-con-foto-de-referencia.jpg (otra mujer, pero la foto está bien hecha) → no es ella · no es ella: El color de los ojos y el tono del cabello son completamente diferentes. (ojos verdes → marrones, pelo rubio → castaño oscuro / negro)
+ok   20261009-1439-2.jpg (castaña de ojos oscuros, no es ella) → no es ella · no es ella: Los ojos de la nueva foto son marrones en lugar de verdes y el tono base del pelo es más oscuro. (ojos verdes → marrones, pelo rubio claro → castaño claro)
+ok   sana-con-foto-de-referencia.jpg (otra mujer, pero la foto está bien hecha) → no es ella · no es ella: El color del pelo, el color de los ojos y los rasgos faciales son completamente diferentes. (ojos verdes → marrones, pelo rubio → castaño oscuro / negro)
 
 el revisor distingue a Allie
    OK prueba_identidad
@@ -132,12 +132,12 @@ ok   un fichero que falta no revienta nada
 el vídeo sale marcado y entero
    OK prueba_marca
 ━━━━ prueba_pisadas
-· Tanda 20261207-173004 · un café por la mañana · etiqueta «cafe»
-· Foto 1 al banco (20261207-173004-1.jpg)
-· Foto 2 al banco (20261207-173004-2.jpg)
-· Tanda 20261207-173004b · un paseo por el barrio · etiqueta «calle»
-· Foto 1 al banco (20261207-173004b-1.jpg)
-· Foto 2 al banco (20261207-173004b-2.jpg)
+· Tanda 20261208-004807 · un café por la mañana · etiqueta «cafe»
+· Foto 1 al banco (20261208-004807-1.jpg)
+· Foto 2 al banco (20261208-004807-2.jpg)
+· Tanda 20261208-004807b · un paseo por el barrio · etiqueta «calle»
+· Foto 1 al banco (20261208-004807b-1.jpg)
+· Foto 2 al banco (20261208-004807b-2.jpg)
 ok   dice haber metido 4
 ok   y hay 4 ficheros de verdad en el banco
 ok   ninguna ficha del índice repite archivo
