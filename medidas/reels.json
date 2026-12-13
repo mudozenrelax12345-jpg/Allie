@@ -4358,5 +4358,72 @@
   "tendencia": "Seguidores planos con un goteo levemente positivo esta semana; alcance de reels disparatadamente irregular. Seguidores 3267: +4 en siete dias y -29 en treinta (10-dic: 3 altas, 1 baja, el mejor saldo diario del mes). Alcance de reels en los ultimos cinco: 117, 178, 205 y 73; la varianza es ahora mayor que la diferencia entre formatos. Interacciones por reel, ya maduradas: 79, 86, 89, 74, 85, 74, 98, 67 - estables en la franja 67-98 y, a diferencia del alcance, sin sobresaltos. Lectura: el numero de personas a las que el algoritmo ensena el reel baila muchisimo de un dia para otro, pero el porcentaje de las que reaccionan es constante.",
   "pendiente": "1) NUEVO Y EL MAS GRAVE: hoy era sabado, publicar.yml SI tenia cron, y GitHub no lo disparo. Los crones de este repositorio no son fiables y la cuenta depende del lanzamiento a mano diario. 2) El carrusel lleva TRECE DIAS sin salir por la misma razon mas la guarda de la hora. Decidir: lanzarlo a mano o quitarle la guarda. 3) El paso Guardar de reel-diario.yml sigue pudiendo perder el reel en un conflicto de rebase con banco.yml. 4) El comentario de publicar.yml contradice su cron (decimo dia). 5) Tres reels montados que no vera nadie. 6) DE FONDO: la base de seguidores.",
   "veredicto": "Hoy SI ha salido: reel a las 10:56 UTC, https://www.instagram.com/reel/Dg2I6Lfp72I/, con las tres fotos revisadas (es Allie, rubia de ojos verdes, jersey rojo junto a la ventana) y un texto que describe lo que se ve. No salio solo, y hoy eso es noticia: era sabado, el cron de publicar.yml SI tocaba, y GitHub no lo arranco. Lo que Teresa queria sin rodeos: el repunte de anteayer no se ha confirmado. El reel del 11-dic hizo 73 de alcance, el peor del mes, justo despues de un 205. Reel normal 73-205 frente a carrusel 116-174: el formato no explica nada, lo explica una base de 3.267 seguidores que lleva un mes plana."
+ },
+ {
+  "fecha": "2026-12-13",
+  "fecha_ultimo_dato": "2026-12-11 (3267 seguidores, solo total; sin desglose de ganados y perdidos). El ultimo dia cerrado con desglose es el 10-dic: 3266, 3 ganados y 1 perdido. El 12-dic todavia no tiene ningun dato en Metricool. Retraso habitual de uno o dos dias.",
+  "seguidores": 3267,
+  "ganados": 3,
+  "perdidos": 1,
+  "alcance_reels": 73,
+  "visualizaciones_reels": 155,
+  "reels_publicados": 1,
+  "formato": "REEL",
+  "enlace": "https://www.instagram.com/reel/Dg4tp2_BIeJ/",
+  "publicacion": "SI. reel_20261213_0318.mp4 publicado a las 10:56:20 UTC por la API de Instagram. Lanzado a mano (workflow_dispatch + sin_guarda=si, run 49100763162, todos los pasos en success). Hoy es DOMINGO y publicar.yml no tenia cron: sus dos crones son '12 8 * * 2,6' y '12 9 * * 2,6', martes y sabado. Los dos disparos por cron de la madrugada (00:06 y 01:09 UTC) acabaron en 'success' sin publicar nada: app/hora.py vio que en Madrid no eran las diez y salto todos los pasos. Metricool SIN TOCAR: el cupo de diciembre sigue intacto.",
+  "la_cadena_hoy": "Limpia. reel-diario.yml corrio a las 03:17 UTC (success) y monto reel_20261213_0318.mp4 con la tanda del banco 20261202-085432; el segundo pase de las 06:36 no genero nada, como debe ser. banco.yml corrio a las 02:46 y 06:36, ambos success, sin necesidad de generar fotos nuevas. El conflicto de rebase entre reel-diario.yml y banco.yml no se ha repetido, pero el arreglo SIGUE SIN HACERSE.",
+  "segunda_mirada": "HECHA Y ES ALLIE. Las tres fotos (videos/fotos/foto1-3.jpg, tanda 20261202-085432) miradas una a una con Read y comparadas con videos/prueba/0-REFERENCIA.jpg: misma cara, melena rubia larga y ondulada y OJOS VERDES claros en las tres, nitidos en los dos primeros planos. Coherentes entre si como un mismo paseo: abrigo camel de solapas sobre polo gris oscuro, calle estrecha de adoquines con fachadas ocres y balcones de forja, dos planos frontales y uno de tres cuartos mirando de lado. TEXTO Y FOTOS ENCAJAN: el pie habla de 'una calle con encanto y un buen abrigo' y de perderse por alli, y es exactamente lo que se ve; hashtags coherentes (#Callejear #OutfitDelDia). Nada que recuerde al lio de las brochas del 15-oct.",
+  "ojo_la_regla_de_las_48_horas_falla_por_primera_vez": "El reel del 11-dic sigue EXACTAMENTE en 73 de alcance y 67 de interacciones, los mismos numeros que ya tenia ayer a 24 horas. Hasta ahora todo maduraba al alza (+10 a +20 de alcance). Este no ha movido ni un punto en 48 horas: no es un dato provisional, es un reel que el algoritmo dejo de repartir el primer dia. Es el peor alcance del mes y es definitivo.",
+  "ojo_el_carrusel_sigue_muerto": "CATORCE DIAS. El ultimo carrusel es del 29-nov (https://www.instagram.com/p/DgUqq3BjhPA/, alcance maduro 151). carrusel.yml no se ha ejecutado hoy ni una vez; sus ultimos cinco runs (12-dic 01:29 y 02:22, 11-dic 01:28 y 02:32, 9-dic 23:59) figuran todos como 'success' sin publicar nada, por lo mismo de siempre: cron puesto a las 08:12/09:12 UTC, GitHub lo arranca de madrugada con trece a diecisiete horas de retraso y app/hora.py lo para en el primer paso. No se arregla moviendo la hora del cron. O se lanza a mano cada dia como el reel, o se le quita la guarda.",
+  "ojo_crones_descuadrados": "UNDECIMO DIA. El comentario de publicar.yml dice 'lunes, miercoles, viernes y sabado' y sus dos crones dicen '12 8 * * 2,6' y '12 9 * * 2,6', o sea martes y sabado. Mandan los crones. Corregir el comentario o el cron, pero que digan lo mismo.",
+  "ojo_reel_pendiente": "Sin cambios: publicar.py coge SIEMPRE el reel mas nuevo. Siguen montados y sin publicar los del 1, 3 y 7 de diciembre (reel_20261201_0023, reel_20261203_0532, reel_20261207_1730). Arreglo de una linea: coger el pendiente mas antiguo.",
+  "ojo_duplicados": "Cero. Antes de lanzar nada se consultaron las publicaciones programadas en Metricool del 13 al 16 de diciembre: lista VACIA. Solo ha salido lo de la API. El cupo de diciembre sigue entero.",
+  "alcance_por_reel": {
+   "20261013 (TRIAL)": 41,
+   "20261014 (TRIAL)": 11,
+   "20261121": 179,
+   "20261124": 105,
+   "20261125": 128,
+   "20261126": 102,
+   "20261128": 169,
+   "20261202": 130,
+   "20261203": 112,
+   "20261204": 116,
+   "20261205": 108,
+   "20261208": 117,
+   "20261209": 178,
+   "20261210": 205,
+   "20261211": 73,
+   "20261212": "sin dato todavia",
+   "20261213": "publicado hoy"
+  },
+  "interacciones_por_reel": {
+   "20261208": 85,
+   "20261209": 74,
+   "20261210": 98,
+   "20261211": 67
+  },
+  "alcance_por_post": {
+   "20261120": 131,
+   "20261122": 165,
+   "20261123": 116,
+   "20261127": 124,
+   "20261129": 151
+  },
+  "variacion_7d": "+4 (3263 el 4-dic -> 3267 el 11-dic)",
+  "variacion_30d": "-25 (3292 el 13-nov -> 3267 el 11-dic)",
+  "serie_seguidores": {
+   "20261206": "3263 (2 y 0)",
+   "20261207": "3264 (1 y 2)",
+   "20261208": "3263 (1 y 1)",
+   "20261209": "3265 (2 y 2)",
+   "20261210": "3266 (3 y 1)",
+   "20261211": "3267 (total, sin desglose)"
+  },
+  "banco": "Banco con fotos de sobra. banco.yml corrio dos veces y no hizo falta generar nada: la tanda usada hoy (20261202-085432) estaba ya en el banco desde el 2-dic. Normal.",
+  "experimento_reel_vs_trial": "CERRADO EN LO QUE SE PREGUNTABA, Y LA RESPUESTA ES LA INCOMODA. El Trial Reel esta descartado de calle: 41 y 11 de alcance, 0 y 9 interacciones. El reel normal lleva una semana entera por encima de eso: 117, 178, 205 y 73 en los ultimos cuatro medidos, mediana 147, y la franja completa del mes va de 73 a 205. La pregunta que Teresa dejo planteada era si en una semana el reel normal no pasaba de cien. SI pasa: tres de los ultimos cuatro estan en 117, 178 y 205, y el mes entero tiene mediana por encima de 115. Pero eso no es una buena noticia, porque los carruseles se mueven en 116-174 exactamente en el mismo rango. O sea: el reel normal gana al Trial Reel y EMPATA con el carrusel. El formato ya no explica nada. Lo que explica el techo es una base de 3.267 seguidores que lleva un mes plana o bajando.",
+  "tendencia": "Seguidores planos; alcance de reels irregular pero dentro de la franja normal de la cuenta. Seguidores 3267: +4 en siete dias, -25 en treinta. El alcance de los cuatro ultimos reels medidos va 117, 178, 205, 73: un recorrido de 73 a 205 que es mayor que cualquier diferencia entre formatos, o sea loteria de reparto del algoritmo. Las interacciones, en cambio, son estables (67-98 en los ultimos ocho reels): el porcentaje de gente que reacciona no se mueve, lo que se mueve es a cuanta gente se lo ensenan.",
+  "pendiente": "1) Los crones de este repositorio no son fiables: hoy era domingo y publicar.yml ni siquiera tenia cron; ayer era sabado, SI tocaba, y GitHub no lo disparo. La cuenta depende del lanzamiento a mano diario. 2) El carrusel lleva CATORCE DIAS sin salir. Decidir: lanzarlo a mano o quitarle la guarda de la hora. 3) El paso Guardar de reel-diario.yml sigue pudiendo perder el reel en un conflicto de rebase con banco.yml. 4) El comentario de publicar.yml contradice su cron (undecimo dia). 5) Tres reels montados que no vera nadie (1, 3 y 7 de diciembre). 6) DE FONDO Y YA ES LO UNICO QUE IMPORTA: la base de seguidores. Ningun cambio de formato va a mover el alcance mientras los seguidores no suban.",
+  "veredicto": "Hoy SI ha salido: reel a las 10:56 UTC, https://www.instagram.com/reel/Dg4tp2_BIeJ/, con las tres fotos revisadas una a una (es Allie, rubia de ojos verdes, abrigo camel en una calle de adoquines) y un texto que describe lo que se ve. Lanzado a mano, como todos los dias: hoy era domingo y publicar.yml no tenia cron. Lo que Teresa queria sin rodeos: el experimento abierto el 16 de octubre se puede cerrar. El reel normal pasa de cien con holgura (mediana 147 esta semana) frente a los 41 y 11 de los dos Trial Reels, asi que el Trial queda descartado para siempre; pero empata con los carruseles (116-174) y eso significa que el formato ya no es el problema. El problema es la base: 3.267 seguidores, -25 en treinta dias. A partir de aqui, cambiar de formato no va a mover nada."
  }
 ]
