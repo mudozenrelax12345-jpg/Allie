@@ -1,7 +1,7 @@
-# Última publicación · 2026-12-15 10:55 UTC
+# Última publicación · 2026-12-16 10:55 UTC
 ## instalar
 
-Successfully installed aiohappyeyeballs-2.7.1 aiohttp-3.14.5 aiosignal-1.4.0 anyio-4.16.0 attrs-26.1.0 certifi-2026.11.20 cffi-2.1.1 charset_normalizer-3.5.3 click-8.5.1 cryptography-51.0.1 edge-tts-7.4.2 filelock-4.6.1 frozenlist-1.8.0 fsspec-2026.9.0 gradio_client-2.7.2 h11-0.16.0 hf-xet-1.8.2 httpcore-1.0.9 httpcore2-2.18.1 httpx-0.29.0 httpx2-2.18.1 huggingface-hub-2.7.0 idna-3.22 multidict-7.2.1 numpy-2.5.5 opencv-python-headless-5.1.0.95 packaging-26.4 pillow-13.0.0 propcache-0.5.4 pycparser-3.12 pyyaml-6.0.5 requests-2.34.2 tabulate-0.10.0 tqdm-4.70.1 truststore-0.10.5 typing-extensions-4.16.0 urllib3-2.8.1 yarl-1.25.1
+Successfully installed aiohappyeyeballs-2.7.1 aiohttp-3.14.5 aiosignal-1.4.0 anyio-4.16.0 attrs-26.1.0 certifi-2026.11.20 cffi-2.1.1 charset_normalizer-3.5.3 click-8.5.1 cryptography-51.0.1 edge-tts-7.4.2 filelock-4.6.1 frozenlist-1.8.0 fsspec-2026.9.0 gradio_client-2.7.2 h11-0.16.0 hf-xet-1.8.2 httpcore-1.0.9 httpcore2-2.18.1 httpx-0.29.0 httpx2-2.18.1 huggingface-hub-2.7.0 idna-3.22 multidict-7.3.0 numpy-2.5.5 opencv-python-headless-5.1.0.95 packaging-26.4 pillow-13.0.0 propcache-0.5.4 pycparser-3.12 pyyaml-6.0.5 requests-2.34.2 tabulate-0.10.0 tqdm-4.70.2 truststore-0.10.5 typing-extensions-4.16.0 urllib3-2.8.1 yarl-1.25.1
 
 [notice] A new release of pip is available: 26.3 -> 26.3.1
 [notice] To update, run: pip install --upgrade pip
@@ -31,15 +31,15 @@ ok   un fichero que falta no revienta nada
 
 el vídeo sale marcado y entero
 ## publicar
-· Vídeo: https://raw.githubusercontent.com/mudozenrelax12345-jpg/Allie/main/videos/reel_20261215_0857.mp4
-· Texto (314 caracteres):
+· Vídeo: https://raw.githubusercontent.com/mudozenrelax12345-jpg/Allie/main/videos/reel_20261216_0131.mp4
+· Texto (194 caracteres):
 🤖 Contenido generado con IA · Allie es un personaje creado con IA
 
-A veces solo hace falta una buena luz y una sonrisa para cambiar el día. ✨ Me encanta cómo queda este top de lunares bajo el sol de la tarde. ¿Te apuntas a buscar rincones con encanto conmigo? 🤎
+Me pierdo entre colores y miradas de reojo. 🧺✨ ¿A que apetece perderse un rato por aquí?
 
-#Allie #AIInfluencer #Lunares #EstiloCasual #Madrid
-· Contenedor 18113259491571997
+#Allie #AIInfluencer #Mercado #Estilo
+· Contenedor 18113394278571997
 ·   10s · IN_PROGRESS
 ·   20s · IN_PROGRESS
 ·   30s · FINISHED
-· PUBLICADO · 18003503262019698 · https://www.instagram.com/reel/Dg93PiNBsbQ/
+· PUBLICADO · 17911607619395632 · https://www.instagram.com/reel/DhAcEoNKy84/
