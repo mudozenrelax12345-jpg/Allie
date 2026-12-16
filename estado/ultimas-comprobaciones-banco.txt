@@ -1,4 +1,4 @@
-Comprobaciones del banco · 2026-12-16 00:12 UTC
+Comprobaciones del banco · 2026-12-16 05:00 UTC
 ━━━━ prueba_vacias
 ok   ajustes arranca con los inputs vacíos
 ok   cloudflare arranca con los inputs vacíos
@@ -50,11 +50,8 @@ ok   lista vacía es lista vacía
 todo arranca con los inputs vacíos
    OK prueba_vacias
 ━━━━ prueba_identidad
-ok   20261009-1439-1.jpg (rubia de ojos verdes, es ella) → es ella · es ella (ojos verdes → verdes, pelo rubio con mechas claras → rubio con mechas claras)
-ok   20261009-1439-2.jpg (castaña de ojos oscuros, no es ella) → no es ella · no es ella: El color de los ojos ha cambiado de verde a marrón y el tono base del pelo es más oscuro. (ojos verdes → marrones, pelo rubio claro con mechas → castaño claro con mechas)
-ok   sana-con-foto-de-referencia.jpg (otra mujer, pero la foto está bien hecha) → no es ella · no es ella: El color de los ojos y el tono del pelo son completamente diferentes. (ojos verdes → marrones, pelo rubio → castaño oscuro / negro)
-
-el revisor distingue a Allie
+· No se pudo traer la referencia para comparar caras: 503 Server Error: Service Temporarily Unavailable for url: https://i.postimg.cc/023T5BJX/IMG-20261001-215255.jpg
+· no se pudo traer la referencia: me salto la comprobación
    OK prueba_identidad
 ━━━━ prueba_manos
 ok   The same woman, standing in a bright minimalist kitchen wi
@@ -67,12 +64,12 @@ ok   The same woman, walking down a street in autumn, smiling a
 ninguna escena pide manos después de quitárselas
    OK prueba_manos
 ━━━━ prueba_pisadas
-· Tanda 20261216-001301 · un café por la mañana · etiqueta «cafe»
-· Foto 1 al banco (20261216-001301-1.jpg)
-· Foto 2 al banco (20261216-001301-2.jpg)
-· Tanda 20261216-001301b · un paseo por el barrio · etiqueta «calle»
-· Foto 1 al banco (20261216-001301b-1.jpg)
-· Foto 2 al banco (20261216-001301b-2.jpg)
+· Tanda 20261216-050103 · un café por la mañana · etiqueta «cafe»
+· Foto 1 al banco (20261216-050103-1.jpg)
+· Foto 2 al banco (20261216-050103-2.jpg)
+· Tanda 20261216-050103b · un paseo por el barrio · etiqueta «calle»
+· Foto 1 al banco (20261216-050103b-1.jpg)
+· Foto 2 al banco (20261216-050103b-2.jpg)
 ok   dice haber metido 4
 ok   y hay 4 ficheros de verdad en el banco
 ok   ninguna ficha del índice repite archivo

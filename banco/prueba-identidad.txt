@@ -1,5 +1,1 @@
-ok   20261009-1439-1.jpg (rubia de ojos verdes, es ella) → es ella · es ella (ojos verde → verde, pelo rubio → rubio)
-ok   20261009-1439-2.jpg (castaña de ojos oscuros, no es ella) → no es ella · no es ella: El color de los ojos es marrón en la foto nueva, mientras que en la referencia son verdes. (ojos verde → marrón, pelo rubio → rubio)
-ok   sana-con-foto-de-referencia.jpg (otra mujer, pero la foto está bien hecha) → no es ella · no es ella: Diferente color de ojos, tono de pelo y rasgos faciales completamente distintos. (ojos verdes → marrones, pelo rubio → castaño oscuro)
-
-el revisor distingue a Allie
+· no se pudo traer la referencia: me salto la comprobación
