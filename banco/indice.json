@@ -3296,7 +3296,106 @@
    "vestuario": "camel-abrigo",
    "sitio": "atocha",
    "creada": "2026-12-15T13:09:41.882814+00:00"
+  },
+  {
+   "archivo": "20261218-204850-1.jpg",
+   "tanda": "20261218-204850",
+   "etiqueta": "calle",
+   "tema": "un día en Madrid",
+   "escena": "The same woman, medium shot, sitting at home on a linen sofa with a wool throw, wearing a mustard-yellow chunky knit jumper. She leans back casually against the cushions, smiling softly with lips together. Cold Madrid winter sunlight streams through the window from a low angle, illuminating the bright blue sky outside and casting warm golden light across the scene.",
+   "usada": null,
+   "vestuario": "mostaza-punto",
+   "sitio": "casa-sofa",
+   "creada": "2026-12-18T20:49:01.750579+00:00"
+  },
+  {
+   "archivo": "20261218-204850-2.jpg",
+   "tanda": "20261218-204850",
+   "etiqueta": "calle",
+   "tema": "un día en Madrid",
+   "escena": "The same woman, close-up shot, sitting at home on a linen sofa with a wool throw, wearing a mustard-yellow chunky knit jumper. She looks slightly off-camera with a playful, elegant expression, lips closed. Crisp dry winter sunlight from Madrid creates high-contrast highlights and soft shadows on the textured fabric of the jumper.",
+   "usada": null,
+   "vestuario": "mostaza-punto",
+   "sitio": "casa-sofa",
+   "creada": "2026-12-18T20:49:09.449099+00:00"
+  },
+  {
+   "archivo": "20261218-204850-3.jpg",
+   "tanda": "20261218-204850",
+   "etiqueta": "calle",
+   "tema": "un día en Madrid",
+   "escena": "The same woman, medium-close shot, sitting at home on a linen sofa with a wool throw, wearing a mustard-yellow chunky knit jumper. She rests comfortably, turning her head slightly toward the camera with a subtle, charming smile, lips together. The bright, clear winter daylight of Madrid fills the interior with a warm, cozy atmosphere.",
+   "usada": null,
+   "vestuario": "mostaza-punto",
+   "sitio": "casa-sofa",
+   "creada": "2026-12-18T20:49:21.022689+00:00"
+  },
+  {
+   "archivo": "20261218-204921-1.jpg",
+   "tanda": "20261218-204921",
+   "etiqueta": "calle",
+   "tema": "paseo con Booby por el parque",
+   "escena": "The same woman, medium shot at a café window table with the street reflected in the glass, wearing a deep burgundy cable-knit jumper, seated inside while bright low winter sun illuminates the cold dry Madrid afternoon, looking directly at the camera with a soft closed-mouth smile, hands resting gently on the wooden table, sharp focus.",
+   "usada": null,
+   "vestuario": "burdeos-punto",
+   "sitio": "cafe-ventana",
+   "creada": "2026-12-18T20:49:31.511113+00:00"
+  },
+  {
+   "archivo": "20261218-204921-2.jpg",
+   "tanda": "20261218-204921",
+   "etiqueta": "calle",
+   "tema": "paseo con Booby por el parque",
+   "escena": "The same woman, close-up shot at a café window table with the street reflected in the glass, wearing a deep burgundy cable-knit jumper, angled slightly to the side with a bright blue winter sky visible outside, gentle positive expression with lips together, hands relaxed out of frame, cinematic soft warm lighting.",
+   "usada": null,
+   "vestuario": "burdeos-punto",
+   "sitio": "cafe-ventana",
+   "creada": "2026-12-18T20:49:37.387748+00:00"
+  },
+  {
+   "archivo": "20261218-204921-3.jpg",
+   "tanda": "20261218-204921",
+   "etiqueta": "calle",
+   "tema": "paseo con Booby por el parque",
+   "escena": "The same woman, medium shot at a café window table with the street reflected in the glass, wearing a deep burgundy cable-knit jumper, turned slightly looking out toward the sunny winter street, subtle playful expression with a soft smile, hands resting on the table, crisp December daylight.",
+   "usada": null,
+   "vestuario": "burdeos-punto",
+   "sitio": "cafe-ventana",
+   "creada": "2026-12-18T20:49:50.233645+00:00"
+  },
+  {
+   "archivo": "20261218-204950-1.jpg",
+   "tanda": "20261218-204950",
+   "etiqueta": "varios",
+   "tema": "el look del día",
+   "escena": "The same woman, medium shot, standing on a quiet Chamberí street with red-brick buildings on a crisp winter day, wearing a black blouse with small white polka dots, posing with hands gently resting by her side, soft low winter sunlight casting long shadows, clear blue winter sky, mouth closed with a soft smile.",
+   "usada": null,
+   "vestuario": "blusa-lunares",
+   "sitio": "chamberi",
+   "creada": "2026-12-18T20:50:17.725848+00:00"
+  },
+  {
+   "archivo": "20261218-204950-2.jpg",
+   "tanda": "20261218-204950",
+   "etiqueta": "varios",
+   "tema": "el look del día",
+   "escena": "The same woman, close-up shot, standing on a quiet Chamberí street with red-brick buildings on a crisp winter day, wearing a black blouse with small white polka dots, looking slightly off-camera with a gentle closed-lip smile, bright low winter sun illuminating her face, vivid blue winter sky background.",
+   "usada": null,
+   "vestuario": "blusa-lunares",
+   "sitio": "chamberi",
+   "creada": "2026-12-18T20:50:31.034419+00:00"
+  },
+  {
+   "archivo": "20261218-204950-3.jpg",
+   "tanda": "20261218-204950",
+   "etiqueta": "varios",
+   "tema": "el look del día",
+   "escena": "The same woman, medium shot, standing on a quiet Chamberí street with red-brick buildings on a crisp winter day, wearing a black blouse with small white polka dots, leaning slightly against a classic brick wall with empty hands, warm winter sunlight, clear blue sky.",
+   "usada": null,
+   "vestuario": "blusa-lunares",
+   "sitio": "chamberi",
+   "creada": "2026-12-18T20:50:36.367247+00:00"
   }
  ],
- "actualizado": "2026-12-18T10:55:11.141396+00:00"
+ "actualizado": "2026-12-18T20:50:36.367294+00:00"
 }
