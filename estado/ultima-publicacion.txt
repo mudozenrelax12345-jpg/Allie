@@ -1,4 +1,4 @@
-# Última publicación · 2026-12-19 11:02 UTC
+# Última publicación · 2026-12-20 10:58 UTC
 ## instalar
 Using cached truststore-0.10.5-py3-none-any.whl (19 kB)
 Using cached pycparser-3.12-py3-none-any.whl (62 kB)
@@ -31,17 +31,19 @@ ok   un fichero que falta no revienta nada
 
 el vídeo sale marcado y entero
 ## publicar
-· Vídeo: https://raw.githubusercontent.com/mudozenrelax12345-jpg/Allie/main/videos/reel_20261219_1055.mp4
-· Texto (285 caracteres):
+· Vídeo: https://raw.githubusercontent.com/mudozenrelax12345-jpg/Allie/main/videos/reel_20261220_1056.mp4
+· Texto (319 caracteres):
 🤖 Contenido generado con IA · Allie es un personaje creado con IA
 
-Las luces de la ciudad siempre me atrapan al atardecer ✨
-Con este abrigo de borreguito marrón no hay frío que se resista.
-¿Prefieres los planes de noche o de día? 🏙️
+Entre estanterías infinitas y un gorro de lana, el invierno se lleva de otra manera.
 
-#Allie #AIInfluencer #CityLights #AutumnVibes #OOTD
-· Contenedor 18113728865571997
+Mejor perderse entre páginas que en la ciudad, ¿no crees?
+
+¿Cuál es tu refugio favorito en los días fríos? 📚✨
+
+#Allie #AIInfluencer #WinterVibes #Bookshelf #CozyStyle
+· Contenedor 18113836544571997
 ·   10s · IN_PROGRESS
 ·   20s · IN_PROGRESS
 ·   30s · FINISHED
-· PUBLICADO · 17950064364388566 · https://www.instagram.com/reel/DhILOnbOms3/
+· PUBLICADO · 18492943417117419 · https://www.instagram.com/reel/DhKvogYBFXL/
