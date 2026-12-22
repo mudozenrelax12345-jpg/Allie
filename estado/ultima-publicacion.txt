@@ -1,4 +1,4 @@
-# Última publicación · 2026-12-21 11:02 UTC
+# Última publicación · 2026-12-22 11:04 UTC
 ## instalar
 Using cached truststore-0.10.5-py3-none-any.whl (19 kB)
 Using cached pycparser-3.12-py3-none-any.whl (62 kB)
@@ -31,17 +31,22 @@ ok   un fichero que falta no revienta nada
 
 el vídeo sale marcado y entero
 ## publicar
-· Vídeo: https://raw.githubusercontent.com/mudozenrelax12345-jpg/Allie/main/videos/reel_20261221_1055.mp4
-· Texto (243 caracteres):
+· Vídeo: https://raw.githubusercontent.com/mudozenrelax12345-jpg/Allie/main/videos/reel_20261222_1056.mp4
+· Texto (264 caracteres):
 🤖 Contenido generado con IA · Allie es un personaje creado con IA
 
-Buscando la luz perfecta junto a la ventana. El negro siempre es un acierto, ¿verdad? ✨
+Aprovechando la mejor luz del día con mi sudadera gris favorita. 🌅
+Este atardecer de postal me tiene enamorada.
+¿Prefieres los amaneceres o los atardeceres?
 
-¿Cuál es tu color favorito para el día a día?
-
-#Allie #AIInfluencer #Estilo #LuzNatural
-· Contenedor 18113928152571997
+#Allie #AIInfluencer #Sunset #Atardecer
+· Contenedor 18114033977571997
 ·   10s · IN_PROGRESS
 ·   20s · IN_PROGRESS
-·   30s · FINISHED
-· PUBLICADO · 18100554515696113 · https://www.instagram.com/reel/DhNU33izDEQ/
+·   30s · IN_PROGRESS
+·   40s · IN_PROGRESS
+·   50s · IN_PROGRESS
+·   60s · IN_PROGRESS
+·   70s · IN_PROGRESS
+·   80s · FINISHED
+· PUBLICADO · 17975030948962715 · https://www.instagram.com/reel/DhP58jTRC0g/
