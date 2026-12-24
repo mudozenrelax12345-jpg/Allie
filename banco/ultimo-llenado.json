@@ -1,49 +1,44 @@
 {
- "cuando": "2026-12-21T11:43:17.071620+00:00",
+ "cuando": "2026-12-24T11:23:20.517844+00:00",
  "temas": [
-  "finde de descanso en el sofá con los gatos",
   "tarde de pintar en casa",
-  "paseo con Booby por el parque"
+  "el look del día",
+  "escapada de fin de semana"
  ],
  "metidas": 9,
- "motivos": [],
+ "motivos": [
+  "foto 2 intento 1: NO es ella: parecido 0.482, por debajo de 0.5",
+  "foto 2 intento 2: NO es ella: parecido 0.499, por debajo de 0.5",
+  "foto 3 intento 1: NO es ella: parecido 0.464, por debajo de 0.5",
+  "foto 3 intento 2: NO es ella: parecido 0.456, por debajo de 0.5",
+  "foto 2 intento 1: NO es ella: parecido 0.459, por debajo de 0.5",
+  "foto 2 intento 2: NO es ella: parecido 0.478, por debajo de 0.5"
+ ],
  "libres": 30,
- "total": 328,
+ "total": 337,
  "gasto": [
   {
    "espacio": "cloudflare @cf/black-forest-labs/flux-2-klein-4b",
    "api": "ai/run",
-   "segundos": 2.5,
+   "segundos": 3.4,
    "pasos": 4
   },
   {
    "espacio": "cloudflare @cf/black-forest-labs/flux-2-klein-4b",
    "api": "ai/run",
-   "segundos": 2.9,
+   "segundos": 3.4,
    "pasos": 4
   },
   {
    "espacio": "cloudflare @cf/black-forest-labs/flux-2-klein-4b",
    "api": "ai/run",
-   "segundos": 2.2,
+   "segundos": 3.0,
    "pasos": 4
   },
   {
    "espacio": "cloudflare @cf/black-forest-labs/flux-2-klein-4b",
    "api": "ai/run",
-   "segundos": 3.3,
-   "pasos": 4
-  },
-  {
-   "espacio": "cloudflare @cf/black-forest-labs/flux-2-klein-4b",
-   "api": "ai/run",
-   "segundos": 4.0,
-   "pasos": 4
-  },
-  {
-   "espacio": "cloudflare @cf/black-forest-labs/flux-2-klein-4b",
-   "api": "ai/run",
-   "segundos": 2.2,
+   "segundos": 2.6,
    "pasos": 4
   },
   {
@@ -55,15 +50,63 @@
   {
    "espacio": "cloudflare @cf/black-forest-labs/flux-2-klein-4b",
    "api": "ai/run",
-   "segundos": 2.1,
+   "segundos": 3.3,
    "pasos": 4
   },
   {
    "espacio": "cloudflare @cf/black-forest-labs/flux-2-klein-4b",
    "api": "ai/run",
-   "segundos": 2.9,
+   "segundos": 3.1,
+   "pasos": 4
+  },
+  {
+   "espacio": "cloudflare @cf/black-forest-labs/flux-2-klein-4b",
+   "api": "ai/run",
+   "segundos": 3.7,
+   "pasos": 4
+  },
+  {
+   "espacio": "cloudflare @cf/black-forest-labs/flux-2-klein-4b",
+   "api": "ai/run",
+   "segundos": 2.3,
+   "pasos": 4
+  },
+  {
+   "espacio": "cloudflare @cf/black-forest-labs/flux-2-klein-4b",
+   "api": "ai/run",
+   "segundos": 2.5,
+   "pasos": 4
+  },
+  {
+   "espacio": "cloudflare @cf/black-forest-labs/flux-2-klein-4b",
+   "api": "ai/run",
+   "segundos": 2.4,
+   "pasos": 4
+  },
+  {
+   "espacio": "cloudflare @cf/black-forest-labs/flux-2-klein-4b",
+   "api": "ai/run",
+   "segundos": 3.3,
+   "pasos": 4
+  },
+  {
+   "espacio": "cloudflare @cf/black-forest-labs/flux-2-klein-4b",
+   "api": "ai/run",
+   "segundos": 3.2,
+   "pasos": 4
+  },
+  {
+   "espacio": "cloudflare @cf/black-forest-labs/flux-2-klein-4b",
+   "api": "ai/run",
+   "segundos": 3.0,
+   "pasos": 4
+  },
+  {
+   "espacio": "cloudflare @cf/black-forest-labs/flux-2-klein-4b",
+   "api": "ai/run",
+   "segundos": 2.0,
    "pasos": 4
   }
  ],
- "segundos_total": 24.4
+ "segundos_total": 43.5
 }
