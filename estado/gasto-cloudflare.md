@@ -2,6 +2,12 @@
 
 Diez mil neuronas al día. Estimaciones nuestras por modelo, no cifras oficiales: valen para comparar, no para facturar.
 
+## 2026-12-25 · 3 neuronas (0 % del día)
+
+| trabajo | neuronas | llamadas bien | llamadas mal |
+|---|---|---|---|
+| probar_cuota | 3 | 1 | 0 |
+
 ## 2026-12-24 · 2052 neuronas (21 % del día)
 
 | trabajo | neuronas | llamadas bien | llamadas mal |
