@@ -989,3 +989,4 @@
 {"cuando": "2026-12-27T11:05:45+00:00", "quien": "banco", "modelo": "@cf/black-forest-labs/flux-2-klein-4b", "clase": "imagen", "ok": true, "segundos": 1.9, "neuronas": 136}
 {"cuando": "2026-12-27T11:05:50+00:00", "quien": "banco", "modelo": "@cf/black-forest-labs/flux-2-klein-4b", "clase": "imagen", "ok": true, "segundos": 2.2, "neuronas": 136}
 {"cuando": "2026-12-27T11:05:56+00:00", "quien": "banco", "modelo": "@cf/black-forest-labs/flux-2-klein-4b", "clase": "imagen", "ok": true, "segundos": 2.2, "neuronas": 136}
+{"cuando": "2026-12-27T14:23:37+00:00", "quien": "probar_cuota", "modelo": "@cf/meta/llama-3.3-70b-instruct-fp8-fast", "clase": "texto", "ok": true, "segundos": 0, "neuronas": 3}
