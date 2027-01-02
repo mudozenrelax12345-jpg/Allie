@@ -1025,3 +1025,15 @@
 {"cuando": "2027-01-01T20:47:11+00:00", "quien": "probar_cuota", "modelo": "@cf/meta/llama-3.3-70b-instruct-fp8-fast", "clase": "texto", "ok": true, "segundos": 0, "neuronas": 3}
 {"cuando": "2027-01-02T01:54:54+00:00", "quien": "probar_cuota", "modelo": "@cf/meta/llama-3.3-70b-instruct-fp8-fast", "clase": "texto", "ok": true, "segundos": 0, "neuronas": 3}
 {"cuando": "2027-01-02T08:59:37+00:00", "quien": "probar_cuota", "modelo": "@cf/meta/llama-3.3-70b-instruct-fp8-fast", "clase": "texto", "ok": true, "segundos": 0, "neuronas": 3}
+{"cuando": "2027-01-02T11:18:48+00:00", "quien": "banco", "modelo": "@cf/black-forest-labs/flux-2-klein-4b", "clase": "imagen", "ok": true, "segundos": 2.5, "neuronas": 136}
+{"cuando": "2027-01-02T11:18:53+00:00", "quien": "banco", "modelo": "@cf/black-forest-labs/flux-2-klein-4b", "clase": "imagen", "ok": true, "segundos": 3.2, "neuronas": 136}
+{"cuando": "2027-01-02T11:18:59+00:00", "quien": "banco", "modelo": "@cf/black-forest-labs/flux-2-klein-4b", "clase": "imagen", "ok": true, "segundos": 2.8, "neuronas": 136}
+{"cuando": "2027-01-02T11:19:06+00:00", "quien": "banco", "modelo": "@cf/black-forest-labs/flux-2-klein-4b", "clase": "imagen", "ok": true, "segundos": 2.8, "neuronas": 136}
+{"cuando": "2027-01-02T11:19:14+00:00", "quien": "banco", "modelo": "@cf/black-forest-labs/flux-2-klein-4b", "clase": "imagen", "ok": true, "segundos": 3.0, "neuronas": 136}
+{"cuando": "2027-01-02T11:19:20+00:00", "quien": "banco", "modelo": "@cf/black-forest-labs/flux-2-klein-4b", "clase": "imagen", "ok": true, "segundos": 4.0, "neuronas": 136}
+{"cuando": "2027-01-02T11:19:25+00:00", "quien": "banco", "modelo": "@cf/black-forest-labs/flux-2-klein-4b", "clase": "imagen", "ok": true, "segundos": 2.8, "neuronas": 136}
+{"cuando": "2027-01-02T11:19:30+00:00", "quien": "banco", "modelo": "@cf/black-forest-labs/flux-2-klein-4b", "clase": "imagen", "ok": true, "segundos": 2.9, "neuronas": 136}
+{"cuando": "2027-01-02T11:19:36+00:00", "quien": "banco", "modelo": "@cf/black-forest-labs/flux-2-klein-4b", "clase": "imagen", "ok": true, "segundos": 3.5, "neuronas": 136}
+{"cuando": "2027-01-02T11:19:43+00:00", "quien": "banco", "modelo": "@cf/black-forest-labs/flux-2-klein-4b", "clase": "imagen", "ok": true, "segundos": 2.7, "neuronas": 136}
+{"cuando": "2027-01-02T11:19:47+00:00", "quien": "banco", "modelo": "@cf/black-forest-labs/flux-2-klein-4b", "clase": "imagen", "ok": true, "segundos": 2.2, "neuronas": 136}
+{"cuando": "2027-01-02T11:19:52+00:00", "quien": "banco", "modelo": "@cf/black-forest-labs/flux-2-klein-4b", "clase": "imagen", "ok": true, "segundos": 2.1, "neuronas": 136}

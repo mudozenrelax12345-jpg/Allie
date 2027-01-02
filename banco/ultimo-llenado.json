@@ -1,46 +1,19 @@
 {
- "cuando": "2026-12-30T11:48:19.716572+00:00",
+ "cuando": "2027-01-02T11:19:54.484877+00:00",
  "temas": [
-  "un día en Madrid",
-  "finde de descanso en el sofá con los gatos",
+  "escapada de fin de semana",
+  "probando sitios nuevos para desayunar",
   "tarde de pintar en casa"
  ],
  "metidas": 9,
  "motivos": [
-  "foto 1 intento 1: NO es ella: parecido 0.477, por debajo de 0.5",
-  "foto 1 intento 2: NO es ella: parecido 0.419, por debajo de 0.5",
-  "foto 1 intento 3: NO es ella: parecido 0.485, por debajo de 0.5",
-  "foto 2 intento 1: los ojos miran hacia direcciones notablemente distintas (estrabismo generado por IA)",
-  "foto 2 intento 2: los ojos miran hacia direcciones distintas (estrabismo)",
-  "foto 2 intento 3: los ojos miran a sitios distintos y el ojo derecho tiene la pupila completamente blanca y deforme"
+  "foto 3 intento 1: Texto deformado en el fondo ('CAVABE BAYA').",
+  "foto 2 intento 1: NO es ella: parecido 0.376, por debajo de 0.5",
+  "foto 2 intento 2: NO es ella: parecido 0.459, por debajo de 0.5"
  ],
  "libres": 30,
- "total": 355,
+ "total": 364,
  "gasto": [
-  {
-   "espacio": "cloudflare @cf/black-forest-labs/flux-2-klein-4b",
-   "api": "ai/run",
-   "segundos": 2.6,
-   "pasos": 4
-  },
-  {
-   "espacio": "cloudflare @cf/black-forest-labs/flux-2-klein-4b",
-   "api": "ai/run",
-   "segundos": 4.4,
-   "pasos": 4
-  },
-  {
-   "espacio": "cloudflare @cf/black-forest-labs/flux-2-klein-4b",
-   "api": "ai/run",
-   "segundos": 3.0,
-   "pasos": 4
-  },
-  {
-   "espacio": "cloudflare @cf/black-forest-labs/flux-2-klein-4b",
-   "api": "ai/run",
-   "segundos": 2.3,
-   "pasos": 4
-  },
   {
    "espacio": "cloudflare @cf/black-forest-labs/flux-2-klein-4b",
    "api": "ai/run",
@@ -50,19 +23,7 @@
   {
    "espacio": "cloudflare @cf/black-forest-labs/flux-2-klein-4b",
    "api": "ai/run",
-   "segundos": 2.7,
-   "pasos": 4
-  },
-  {
-   "espacio": "cloudflare @cf/black-forest-labs/flux-2-klein-4b",
-   "api": "ai/run",
-   "segundos": 3.1,
-   "pasos": 4
-  },
-  {
-   "espacio": "cloudflare @cf/black-forest-labs/flux-2-klein-4b",
-   "api": "ai/run",
-   "segundos": 3.4,
+   "segundos": 3.2,
    "pasos": 4
   },
   {
@@ -74,39 +35,57 @@
   {
    "espacio": "cloudflare @cf/black-forest-labs/flux-2-klein-4b",
    "api": "ai/run",
+   "segundos": 2.8,
+   "pasos": 4
+  },
+  {
+   "espacio": "cloudflare @cf/black-forest-labs/flux-2-klein-4b",
+   "api": "ai/run",
+   "segundos": 3.0,
+   "pasos": 4
+  },
+  {
+   "espacio": "cloudflare @cf/black-forest-labs/flux-2-klein-4b",
+   "api": "ai/run",
+   "segundos": 4.0,
+   "pasos": 4
+  },
+  {
+   "espacio": "cloudflare @cf/black-forest-labs/flux-2-klein-4b",
+   "api": "ai/run",
+   "segundos": 2.8,
+   "pasos": 4
+  },
+  {
+   "espacio": "cloudflare @cf/black-forest-labs/flux-2-klein-4b",
+   "api": "ai/run",
+   "segundos": 2.9,
+   "pasos": 4
+  },
+  {
+   "espacio": "cloudflare @cf/black-forest-labs/flux-2-klein-4b",
+   "api": "ai/run",
+   "segundos": 3.5,
+   "pasos": 4
+  },
+  {
+   "espacio": "cloudflare @cf/black-forest-labs/flux-2-klein-4b",
+   "api": "ai/run",
+   "segundos": 2.7,
+   "pasos": 4
+  },
+  {
+   "espacio": "cloudflare @cf/black-forest-labs/flux-2-klein-4b",
+   "api": "ai/run",
+   "segundos": 2.2,
+   "pasos": 4
+  },
+  {
+   "espacio": "cloudflare @cf/black-forest-labs/flux-2-klein-4b",
+   "api": "ai/run",
    "segundos": 2.1,
-   "pasos": 4
-  },
-  {
-   "espacio": "cloudflare @cf/black-forest-labs/flux-2-klein-4b",
-   "api": "ai/run",
-   "segundos": 2.5,
-   "pasos": 4
-  },
-  {
-   "espacio": "cloudflare @cf/black-forest-labs/flux-2-klein-4b",
-   "api": "ai/run",
-   "segundos": 2.7,
-   "pasos": 4
-  },
-  {
-   "espacio": "cloudflare @cf/black-forest-labs/flux-2-klein-4b",
-   "api": "ai/run",
-   "segundos": 3.4,
-   "pasos": 4
-  },
-  {
-   "espacio": "cloudflare @cf/black-forest-labs/flux-2-klein-4b",
-   "api": "ai/run",
-   "segundos": 2.6,
-   "pasos": 4
-  },
-  {
-   "espacio": "cloudflare @cf/black-forest-labs/flux-2-klein-4b",
-   "api": "ai/run",
-   "segundos": 2.7,
    "pasos": 4
   }
  ],
- "segundos_total": 42.8
+ "segundos_total": 34.5
 }
