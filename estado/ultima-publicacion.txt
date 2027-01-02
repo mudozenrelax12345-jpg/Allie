@@ -1,10 +1,10 @@
-# Última publicación · 2027-01-01 11:03 UTC
+# Última publicación · 2027-01-02 11:07 UTC
 ## instalar
 Using cached truststore-0.10.5-py3-none-any.whl (19 kB)
-Using cached pycparser-3.12-py3-none-any.whl (62 kB)
+Downloading pycparser-3.13-py3-none-any.whl (64 kB)
 Installing collected packages: urllib3, typing-extensions, truststore, tqdm, tabulate, pyyaml, pycparser, propcache, pillow, packaging, numpy, multidict, idna, hf-xet, h11, fsspec, frozenlist, filelock, click, charset_normalizer, certifi, attrs, aiohappyeyeballs, yarl, requests, opencv-python-headless, httpcore2, httpcore, cffi, anyio, aiosignal, httpx2, httpx, cryptography, aiohttp, huggingface-hub, edge-tts, gradio_client
 
-Successfully installed aiohappyeyeballs-2.7.1 aiohttp-3.14.5 aiosignal-1.4.0 anyio-4.17.0 attrs-26.2.0 certifi-2026.11.20 cffi-2.1.1 charset_normalizer-3.5.3 click-8.5.1 cryptography-51.0.1 edge-tts-7.4.3 filelock-4.7.0 frozenlist-1.8.0 fsspec-2026.9.0 gradio_client-2.7.2 h11-0.16.0 hf-xet-1.8.2 httpcore-1.0.9 httpcore2-2.18.4 httpx-0.29.0 httpx2-2.18.4 huggingface-hub-2.9.0 idna-3.22 multidict-7.3.0 numpy-2.6.0 opencv-python-headless-5.1.0.95 packaging-26.4 pillow-13.0.0 propcache-0.5.4 pycparser-3.12 pyyaml-6.0.5 requests-2.34.2 tabulate-0.10.0 tqdm-4.70.2 truststore-0.10.5 typing-extensions-4.16.0 urllib3-2.8.1 yarl-1.25.1
+Successfully installed aiohappyeyeballs-2.7.1 aiohttp-3.14.5 aiosignal-1.4.0 anyio-4.17.0 attrs-26.2.0 certifi-2026.11.20 cffi-2.1.1 charset_normalizer-3.5.3 click-8.5.1 cryptography-51.0.1 edge-tts-7.4.3 filelock-4.7.0 frozenlist-1.8.0 fsspec-2026.9.0 gradio_client-2.7.2 h11-0.16.0 hf-xet-1.8.2 httpcore-1.0.9 httpcore2-2.18.4 httpx-0.29.0 httpx2-2.18.4 huggingface-hub-2.9.0 idna-3.22 multidict-7.3.0 numpy-2.6.0 opencv-python-headless-5.1.0.95 packaging-26.4 pillow-13.1.0 propcache-0.5.4 pycparser-3.13 pyyaml-6.0.5 requests-2.34.2 tabulate-0.10.0 tqdm-4.70.2 truststore-0.10.5 typing-extensions-4.16.0 urllib3-2.8.1 yarl-1.25.1
 ## barreras
 ok   un reel sin texto no se publica
 · r.mp4 ya se publicó. No lo repito.
@@ -31,15 +31,15 @@ ok   un fichero que falta no revienta nada
 
 el vídeo sale marcado y entero
 ## publicar
-· Vídeo: https://raw.githubusercontent.com/mudozenrelax12345-jpg/Allie/main/videos/reel_20270101_1055.mp4
-· Texto (357 caracteres):
+· Vídeo: https://raw.githubusercontent.com/mudozenrelax12345-jpg/Allie/main/videos/reel_20270102_1056.mp4
+· Texto (336 caracteres):
 🤖 Contenido generado con IA · Allie es un personaje creado con IA
 
-Buscando mi mejor perfil entre piedras milenarias y un frío que se cuela con elegancia. 🧥✨ Este atardecer dorado tiene algo que me atrapa y no me deja mirar a otro lado. ¿Te gusta más cuando miro a la cámara o cuando me despisto con el paisaje? 🏛️
+Luces de neón y mi gorro gris favorito para esta tarde por la ciudad ✨. A veces solo hace falta una sonrisa cómplice y abrigarse bien para disfrutar del ambiente. ¿Cuál es tu plan favorito cuando cae el sol en la calle? 🏙️🧥
 
-#Allie #AIInfluencer #Atardecer #Invierno
-· Contenedor 18115252952571997
+#Allie #AIInfluencer #StreetStyle #NeonVibes
+· Contenedor 18115357256571997
 ·   10s · IN_PROGRESS
 ·   20s · IN_PROGRESS
 ·   30s · FINISHED
-· PUBLICADO · 18250973839315521 · https://www.instagram.com/reel/Dhppt8kys_O/
+· PUBLICADO · 17886343860547729 · https://www.instagram.com/reel/DhsO-q7u9rb/
